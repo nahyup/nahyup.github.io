@@ -25,6 +25,10 @@ Samsung Semiconductor published a technical deep dive, "ENSS™: The Next Fronti
 Samsung officially commercialized ENSS with the Exynos 2600 in the Galaxy S26 series, bringing AI-based upscaling and frame generation to mobile GPUs. [ENSS technology page](https://semiconductor.samsung.com/technologies/processor/enss)
 ![ENSS technology](../images/enss-2026.png)
 
+### 2026-04-27
+Samsung released the official **ENSS: AI-Powered Graphics Evolution** video, introducing Exynos Neural Super Sampling. [Watch on YouTube](https://youtu.be/hkU-c2lLSTc)
+![ENSS official video](../images/enss-youtube.jpg)
+
 ### 2025-12-19
-Excited to announce that Exynos ENSS (Exynos Neural Super Sampling) is finally on [Youtube](https://lnkd.in/gADQ7iwx)!
+Excited to announce that Exynos ENSS (Exynos Neural Super Sampling) is finally on [YouTube](https://youtu.be/jJU7U0ffNOs)!
 ![ENSS](../images/enss.png)

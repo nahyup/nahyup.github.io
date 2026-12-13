@@ -79,6 +79,27 @@ Selected Patents
 
 U.S.-registered patents 
 
+* US Patent 12,825,056 Device and method with two-dimensional scene reconstruction for dynamic three-dimensional space
+* US Patent 12,824,939 Electronic device and method with image noise removal
+* US Patent 12,793,330 Device and method with scene component information estimation
+* US Patent 12,793,178 Method and apparatus with super-sampling
+* US Patent 12,762,792 Method of determining illumination pattern for three-dimensional scene and method and apparatus for modeling three-dimensional scene
+* US Patent 12,755,334 Neural supersampling method and device
+* US Patent 12,749,155 Rendering method and device and training method for rendering
+* US Patent 12,725,346 Image processing method and device using the same
+* US Patent 12,711,574 Method and apparatus with supersampling
+* US Patent 12,705,820 Method and apparatus with neural rendering based on view augmentation
+* US Patent 12,688,552 Method and apparatus with adaptive super sampling
+* US Patent 12,682,515 Method and device with image generation based on neural scene representation
+* US Patent 12,670,660 Method and apparatus with neural scene representation data
+* US Patent 12,670,546 Apparatus and method with image resolution upscaling
+* US Patent 12,651,439 Method and apparatus with neural network model for scene representation
+* US Patent 12,651,315 Method and apparatus with degraded image restoration
+* US Patent 12,626,325 Method and apparatus with image processing
+* US Patent 12,585,434 Computing device with pixel unshuffle and pixel shuffle operations and computing method therefor
+* US Patent 12,573,129 Method and device for representing rendered scenes
+* US Patent 12,555,205 Method and apparatus with image deblurring
+* US Patent 12,548,117 Device and method with increasing resolution of frame in G-buffer domain
 * US Patent 12,260,533 Method and apparatus with contrast adjustment 
 * US Patent 12,219,113 Method and apparatus with image correction 
 * US Patent 12,198,245 Three-dimensional (3D) rendering method and apparatus
