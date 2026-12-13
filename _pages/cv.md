@@ -58,6 +58,7 @@ Education
 Awards and Honors
 -----
 
+* 2026: AP Excellent Award, Samsung S.LSI SOC Development Team - Advanced development and commercialization of Neural Graphics S/W Solution
 * 2025: Outstanding Achievement - Silver Medal, Samsung S.LSI
 * 2023: Project Achievement - Excellence Awards, SAIT
 * 2022: Idea Challenge - Grand Prize, SAIT
