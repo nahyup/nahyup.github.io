@@ -78,16 +78,16 @@ Selected Publications
 Selected Patents
 -----
 
-U.S.-registered patents 
+U.S.-registered patents, grouped by research area.
+
+**Neural Rendering & Super-Resolution**
 
 * US Patent 12,825,056 Device and method with two-dimensional scene reconstruction for dynamic three-dimensional space
-* US Patent 12,824,939 Electronic device and method with image noise removal
 * US Patent 12,793,330 Device and method with scene component information estimation
 * US Patent 12,793,178 Method and apparatus with super-sampling
 * US Patent 12,762,792 Method of determining illumination pattern for three-dimensional scene and method and apparatus for modeling three-dimensional scene
 * US Patent 12,755,334 Neural supersampling method and device
 * US Patent 12,749,155 Rendering method and device and training method for rendering
-* US Patent 12,725,346 Image processing method and device using the same
 * US Patent 12,711,574 Method and apparatus with supersampling
 * US Patent 12,705,820 Method and apparatus with neural rendering based on view augmentation
 * US Patent 12,688,552 Method and apparatus with adaptive super sampling
@@ -95,40 +95,54 @@ U.S.-registered patents
 * US Patent 12,670,660 Method and apparatus with neural scene representation data
 * US Patent 12,670,546 Apparatus and method with image resolution upscaling
 * US Patent 12,651,439 Method and apparatus with neural network model for scene representation
-* US Patent 12,651,315 Method and apparatus with degraded image restoration
-* US Patent 12,626,325 Method and apparatus with image processing
 * US Patent 12,585,434 Computing device with pixel unshuffle and pixel shuffle operations and computing method therefor
 * US Patent 12,573,129 Method and device for representing rendered scenes
-* US Patent 12,555,205 Method and apparatus with image deblurring
 * US Patent 12,548,117 Device and method with increasing resolution of frame in G-buffer domain
-* US Patent 12,260,533 Method and apparatus with contrast adjustment 
-* US Patent 12,219,113 Method and apparatus with image correction 
-* US Patent 12,198,245 Three-dimensional (3D) rendering method and apparatus
-* US Patent 12,086,212 Burst image-based image restoration method and apparatus 
-* US Patent 11,410,363 Modeling method and apparatus and apparatus using fluid animation graph 
-* US Patent 11,320,832 Method and apparatus with ego motion information estimation 
 * US Patent 11,295,220 Method and apparatus with key-value coupling
-* US Patent 11,204,253 Method and apparatus for displaying virtual route 
-* US Patent 11,175,149 Vehicle localization method and apparatus 
-* US Patent 10,950,036 Method and apparatus for three-dimensional (3D) rendering 
-* US Patent 10,891,795 Localization method and apparatus based on 3D color map
-* US Patent 10,810,745 Method and apparatus with image segmentation 
-* US Patent 10,789,750 Modeling method and apparatus using fluid animation graph 
-* US Patent 10,755,004 Method and apparatus for modeling object 
-* US Patent 10,740,626 Method and apparatus for identifying driving lane 
-* US Patent 10,732,004 Method and apparatus for displaying virtual route 
-* US Patent 10,713,397 Method and apparatus for modeling a target object based on particles 
-* US Patent 10,685,241 Method and apparatus for indicating lane 
-* US Patent 10,606,966 Method and apparatus for modeling deformable body including particles 
-* US Patent 10,572,609 Method and apparatus to model objects including particles 
+
+**Computational Photography & Image Processing**
+
+* US Patent 12,824,939 Electronic device and method with image noise removal
+* US Patent 12,725,346 Image processing method and device using the same
+* US Patent 12,651,315 Method and apparatus with degraded image restoration
+* US Patent 12,626,325 Method and apparatus with image processing
+* US Patent 12,555,205 Method and apparatus with image deblurring
+* US Patent 12,260,533 Method and apparatus with contrast adjustment
+* US Patent 12,219,113 Method and apparatus with image correction
+* US Patent 12,086,212 Burst image-based image restoration method and apparatus
+* US Patent 10,810,745 Method and apparatus with image segmentation
+
+**Rendering & Physics-Based Modeling/Simulation**
+
+* US Patent 12,198,245 Three-dimensional (3D) rendering method and apparatus
+* US Patent 11,410,363 Modeling method and apparatus and apparatus using fluid animation graph
+* US Patent 10,950,036 Method and apparatus for three-dimensional (3D) rendering
+* US Patent 10,789,750 Modeling method and apparatus using fluid animation graph
+* US Patent 10,755,004 Method and apparatus for modeling object
+* US Patent 10,713,397 Method and apparatus for modeling a target object based on particles
+* US Patent 10,606,966 Method and apparatus for modeling deformable body including particles
+* US Patent 10,572,609 Method and apparatus to model objects including particles
 * US Patent 10,565,328 Method and apparatus for modeling based on particles for efficient constraints processing
-* US Patent 10,360,319 Particle-based modeling method and apparatus 
+* US Patent 10,360,319 Particle-based modeling method and apparatus
 * US Patent 10,261,976 Method and apparatus for modeling smoke turbulence based on patch
+* US Patent 10,127,711 Method and apparatus rendering caustics
+* US Patent 10,121,253 Method and apparatus for modeling target object to represent smooth silhouette
+* US Patent 10,002,432 Method and apparatus for rendering target fluid
+* US Patent 9,953,109 Object modeling method and apparatus
+
+**AR/VR & Automotive Vision**
+
+* US Patent 11,320,832 Method and apparatus with ego motion information estimation
+* US Patent 11,204,253 Method and apparatus for displaying virtual route
+* US Patent 11,175,149 Vehicle localization method and apparatus
+* US Patent 10,891,795 Localization method and apparatus based on 3D color map
+* US Patent 10,740,626 Method and apparatus for identifying driving lane
+* US Patent 10,732,004 Method and apparatus for displaying virtual route
+* US Patent 10,685,241 Method and apparatus for indicating lane
+
+**Medical Imaging**
+
 * US Patent 10,130,332 Method and apparatus of diagnosing cardiac diseases based on modeling of cardiac motion
-* US Patent 10,127,711 Method and apparatus rendering caustics 
-* US Patent 10,121,253 Method and apparatus for modeling target object to represent smooth silhouette 
-* US Patent 10,002,432 Method and apparatus for rendering target fluid 
-* US Patent 9,953,109 Object modeling method and apparatus 
 * US Patent 9,924,869 Method and apparatus for determining blood flow required, method and apparatus for producing blood flow image, and method and apparatus for processing myocardial perfusion image
 * US Patent 9,558,587 Method and apparatus for creating model of patient specified target organ
 * US Patent 9,514,280 Method and apparatus for creating model of patient specified target organ based on blood vessel structure
