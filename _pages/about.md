@@ -21,6 +21,10 @@ Samsung Developer released **Neural Frame Fusion (NFF) v1.0.0**, the official SD
 Samsung Semiconductor published a technical deep dive, "ENSS™: The Next Frontier in Mobile AI Graphics," covering the NSS/NFG pipeline and the Vulkan-based zero-copy AI inference framework. [Read more](https://semiconductor.samsung.com/news-events/tech-blog/enss-the-next-frontier-in-mobile-ai-graphics)
 ![ENSS technical deep dive](../images/enss-techblog.png)
 
+### 2026-08-05
+Our paper **"Locality-aware Training for Online Radiance Caching in Path Tracing on Mobile Platforms"** (MobileRC) was published at Eurographics Symposium on Rendering 2026 / Computer Graphics Forum. [Read more](https://doi.org/10.1111/cgf.70537)
+![MobileRC](../images/egsr2026.jpg)
+
 ### 2026-04-28
 Samsung officially commercialized ENSS with the Exynos 2600 in the Galaxy S26 series, bringing AI-based upscaling and frame generation to mobile GPUs. [ENSS technology page](https://semiconductor.samsung.com/technologies/processor/enss)
 ![ENSS technology](../images/enss-2026.png)
